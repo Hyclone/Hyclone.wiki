@@ -1,2 +1,2 @@
-> Author: @AFCMS
-> Date: 2022
+Author: @AFCMS
+Date: 2022
