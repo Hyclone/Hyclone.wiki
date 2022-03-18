@@ -1,2 +1,1 @@
-Author: @AFCMS
-Date: 2022
+AFCM - 2022
